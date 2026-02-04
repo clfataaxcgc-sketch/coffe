@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-label="Roast day illustration">
+  <rect width="480" height="320" rx="26" fill="rgba(11,11,15,0.9)"/>
+  <rect x="80" y="90" width="320" height="140" rx="26" fill="#11131a"/>
+  <rect x="100" y="110" width="280" height="100" rx="22" fill="#ffb15c"/>
+  <circle cx="150" cy="160" r="18" fill="#11131a"/>
+  <circle cx="310" cy="160" r="18" fill="#11131a"/>
+  <path d="M220 136c14 8 14 32 0 40" fill="none" stroke="rgba(0,0,0,0.4)" stroke-width="4" stroke-linecap="round"/>
+</svg>
+

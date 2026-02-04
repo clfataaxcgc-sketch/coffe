@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Coffe — Gallery</title>
+    <meta name="description" content="Gallery of coffee moments — drinks, beans, and the space." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Coffe home">
+          <img class="brand-mark" src="assets/images/coffee-bean.svg" alt="" />
+          <span class="brand-text">Coffe</span>
+        </a>
+
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Open menu</span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" data-nav>
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="menu.html">Menu</a>
+          <a class="nav-link is-active" href="gallery.html">Gallery</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme">
+            <span data-theme-label>Dark</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="page">
+      <section class="page-hero">
+        <div class="container page-hero-grid">
+          <div>
+            <p class="eyebrow">Gallery</p>
+            <h1>A few moments from the bar.</h1>
+            <p class="muted">Swap these SVG placeholders with your real photos later.</p>
+          </div>
+          <div class="frame">
+            <img src="assets/images/gallery-collage.svg" alt="Illustration collage of coffee photos" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="filters">
+            <button class="chip is-active" type="button" data-filter="all">All</button>
+            <button class="chip" type="button" data-filter="drinks">Drinks</button>
+            <button class="chip" type="button" data-filter="beans">Beans</button>
+            <button class="chip" type="button" data-filter="space">Space</button>
+          </div>
+
+          <div class="gallery" data-gallery>
+            <figure class="gallery-item" data-tags="drinks">
+              <img src="assets/images/gallery-drink.svg" alt="Coffee drink" />
+              <figcaption class="muted">Signature latte</figcaption>
+            </figure>
+            <figure class="gallery-item" data-tags="beans">
+              <img src="assets/images/gallery-beans.svg" alt="Coffee beans" />
+              <figcaption class="muted">Single-origin beans</figcaption>
+            </figure>
+            <figure class="gallery-item" data-tags="space">
+              <img src="assets/images/gallery-space.svg" alt="Coffee shop space" />
+              <figcaption class="muted">Cozy corner</figcaption>
+            </figure>
+            <figure class="gallery-item" data-tags="drinks">
+              <img src="assets/images/gallery-coldbrew.svg" alt="Cold brew coffee" />
+              <figcaption class="muted">Cold brew</figcaption>
+            </figure>
+            <figure class="gallery-item" data-tags="space">
+              <img src="assets/images/gallery-counter.svg" alt="Coffee counter" />
+              <figcaption class="muted">The bar</figcaption>
+            </figure>
+            <figure class="gallery-item" data-tags="beans">
+              <img src="assets/images/gallery-roast.svg" alt="Coffee roasting" />
+              <figcaption class="muted">Roast day</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <p class="footer-brand">Coffe</p>
+          <p class="muted">HTML • CSS • JS website template.</p>
+        </div>
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="menu.html">Menu</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <p class="muted">© <span data-year></span> Coffe. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
+

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Map pin illustration">
+  <defs>
+    <linearGradient id="pin" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffb15c"/>
+      <stop offset="1" stop-color="#ff7a59"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="32" fill="rgba(11,11,15,0.9)"/>
+  <rect x="70" y="80" width="500" height="200" rx="26" fill="#11131a"/>
+  <path d="M90 120H270L330 210H150Z" fill="rgba(110,231,255,0.16)"/>
+  <path d="M270 120H450L390 210H330Z" fill="rgba(255,255,255,0.06)"/>
+  <ellipse cx="320" cy="256" rx="60" ry="12" fill="rgba(0,0,0,0.7)"/>
+  <g transform="translate(280 120)">
+    <path d="M40 0c-18 0-32 14-32 32 0 22 32 60 32 60s32-38 32-60C72 14 58 0 40 0Z" fill="url(#pin)"/>
+    <circle cx="40" cy="30" r="12" fill="#11131a"/>
+  </g>
+</svg>
+

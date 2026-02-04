@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-label="Coffee shop interior illustration">
+  <rect width="480" height="320" rx="26" fill="rgba(11,11,15,0.9)"/>
+  <rect x="48" y="60" width="384" height="160" rx="20" fill="#11131a"/>
+  <rect x="72" y="84" width="120" height="90" rx="14" fill="rgba(255,255,255,0.06)"/>
+  <rect x="190" y="84" width="120" height="90" rx="14" fill="rgba(255,255,255,0.06)"/>
+  <rect x="308" y="84" width="96" height="90" rx="14" fill="rgba(255,255,255,0.06)"/>
+  <rect x="60" y="182" width="360" height="56" rx="16" fill="#ffb15c"/>
+  <rect x="110" y="172" width="40" height="40" rx="12" fill="#11131a"/>
+  <rect x="330" y="172" width="40" height="40" rx="12" fill="#11131a"/>
+  <circle cx="240" cy="194" r="16" fill="#11131a"/>
+</svg>
+

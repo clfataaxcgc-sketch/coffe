@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Coffe — Contact</title>
+    <meta name="description" content="Contact Coffe — location, hours, and a message form." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Coffe home">
+          <img class="brand-mark" src="assets/images/coffee-bean.svg" alt="" />
+          <span class="brand-text">Coffe</span>
+        </a>
+
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Open menu</span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" data-nav>
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="menu.html">Menu</a>
+          <a class="nav-link" href="gallery.html">Gallery</a>
+          <a class="nav-link is-active" href="contact.html">Contact</a>
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme">
+            <span data-theme-label>Dark</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="page">
+      <section class="page-hero">
+        <div class="container page-hero-grid">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h1>Let’s talk coffee.</h1>
+            <p class="muted">Send a message or update the address/phone below.</p>
+          </div>
+          <div class="frame">
+            <img src="assets/images/contact-map.svg" alt="Illustration of a map pin" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container two-col">
+          <form class="card form" data-contact-form>
+            <h2>Message us</h2>
+            <p class="muted">This form uses JavaScript (no backend). You can connect it to your server later.</p>
+
+            <label class="field">
+              <span class="field-label">Name</span>
+              <input name="name" type="text" placeholder="Your name" autocomplete="name" required />
+            </label>
+
+            <label class="field">
+              <span class="field-label">Email</span>
+              <input name="email" type="email" placeholder="you@example.com" autocomplete="email" required />
+            </label>
+
+            <label class="field">
+              <span class="field-label">Message</span>
+              <textarea name="message" rows="5" placeholder="How can we help?" required></textarea>
+            </label>
+
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <p class="muted small" data-form-status role="status" aria-live="polite"></p>
+          </form>
+
+          <aside class="stack">
+            <div class="card">
+              <h3>Visit</h3>
+              <p class="muted">
+                <strong>Address:</strong> Your address here<br />
+                <strong>Phone:</strong> +00 000 000 000<br />
+                <strong>Email:</strong> hello@coffe.local
+              </p>
+            </div>
+            <div class="card">
+              <h3>Hours</h3>
+              <p class="muted">Mon–Fri: 7:00–18:00<br />Sat–Sun: 8:00–17:00</p>
+              <a class="btn btn-ghost" href="menu.html">View menu</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <p class="footer-brand">Coffe</p>
+          <p class="muted">HTML • CSS • JS website template.</p>
+        </div>
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="menu.html">Menu</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <p class="muted">© <span data-year></span> Coffe. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
+

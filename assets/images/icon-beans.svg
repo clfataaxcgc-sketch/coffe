@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img" aria-label="Coffee beans icon">
+  <defs>
+    <linearGradient id="b1" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffb15c"/>
+      <stop offset="1" stop-color="#ff7a59"/>
+    </linearGradient>
+    <linearGradient id="b2" x1="1" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#6ee7ff"/>
+      <stop offset="1" stop-color="#ffb15c"/>
+    </linearGradient>
+  </defs>
+  <rect width="80" height="80" rx="24" fill="rgba(255,255,255,0.06)"/>
+  <g transform="translate(10 10)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 8c10-4 20 0 24 10 4 10-1 22-11 26-10 4-20 0-24-10C3 24 8 12 18 8Z" fill="url(#b1)" stroke="rgba(0,0,0,0.35)" stroke-width="3"/>
+    <path d="M30 8c10-4 20 0 24 10 4 10-1 22-11 26-10 4-20 0-24-10C15 24 20 12 30 8Z" fill="url(#b2)" stroke="rgba(0,0,0,0.25)" stroke-width="3"/>
+    <path d="M20 10c-6 6-8 13-6 20" stroke="rgba(0,0,0,0.4)" stroke-width="3"/>
+    <path d="M32 10c-6 6-8 13-6 20" stroke="rgba(255,255,255,0.7)" stroke-width="2"/>
+  </g>
+</svg>
+

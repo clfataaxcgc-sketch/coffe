@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title >Coffe — Home</title>
+    <meta name="description" content="A modern 5-page coffee shop website built with HTML, CSS, and JavaScript." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Coffe home">
+          <img class="brand-mark" src="assets/images/coffee-bean.svg" alt="" />
+          <span class="brand-text">Coffe</span>
+        </a>
+
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Open menu</span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" data-nav>
+          <a class="nav-link is-active" href="index.html">Home</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="menu.html">Menu</a>
+          <a class="nav-link" href="gallery.html">Gallery</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme">
+            <span data-theme-label>Dark</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Fresh roasted • Crafted daily</p>
+            <h1 class="hero-title">Coffee that tastes like a good morning.</h1>
+            <p class="hero-subtitle">
+              A clean, modern 5-page website template for a coffee shop — built with simple HTML, CSS, and JavaScript.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="menu.html">See the menu</a>
+              <a class="btn btn-ghost" href="contact.html">Book a table</a>
+            </div>
+
+            <dl class="stats">
+              <div class="stat">
+                <dt>Roasts</dt>
+                <dd>Weekly</dd>
+              </div>
+              <div class="stat">
+                <dt>Beans</dt>
+                <dd>Single-origin</dd>
+              </div>
+              <div class="stat">
+                <dt>Pickup</dt>
+                <dd>Fast</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-card">
+            <img class="hero-image" src="imge/home.02.jpeg" alt="Illustration of a coffee cup" />
+            <div class="hero-card-bottom">
+              <div>
+                <p class="muted">Today’s special</p>
+                <p class="hero-special">Caramel Latte</p>
+              </div>
+              <a class="chip" href="menu.html#specials">View</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Why people love Coffe</h2>
+            <p class="muted">Quick highlights you can customize for your business.</p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <img class="card-icon" src="assets/images/icon-beans.svg" alt="" />
+              <h3>Quality beans</h3>
+              <p class="muted">We source beans with traceable origins and roast for balance and sweetness.</p>
+            </article>
+            <article class="card">
+              <img class="card-icon" src="assets/images/icon-cup.svg" alt="" />
+              <h3>Made to order</h3>
+              <p class="muted">Every drink is crafted fresh — espresso dialed in daily.</p>
+            </article>
+            <article class="card">
+              <img class="card-icon" src="assets/images/icon-wifi.svg" alt="" />
+              <h3>Work-friendly</h3>
+              <p class="muted">Comfortable seating, fast Wi‑Fi, and plenty of charging spots.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="container two-col">
+          <div>
+            <h2>Cozy space, great coffee.</h2>
+            <p class="muted">
+              Use this area to tell your story. Add your hours, location, or what makes your place special.
+            </p>
+            <ul class="checklist">
+              <li>Breakfast pastries</li>
+              <li>Seasonal drinks</li>
+              <li>Takeaway & dine‑in</li>
+            </ul>
+            <a class="btn btn-primary" href="about.html">Read our story</a>
+          </div>
+
+          <div class="frame">
+            <img src="assets/images/coffee-shop.svg" alt="Illustration of a coffee shop counter" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <p class="footer-brand">Coffe</p>
+          <p class="muted">HTML • CSS • JS website template.</p>
+        </div>
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="menu.html">Menu</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <p class="muted">© <span data-year></span> Coffe. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
+

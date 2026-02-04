@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Coffe — Menu</title>
+    <meta name="description" content="Explore our coffee menu — espresso, filter, and seasonal specials." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Coffe home">
+          <img class="brand-mark" src="assets/images/coffee-bean.svg" alt="" />
+          <span class="brand-text">Coffe</span>
+        </a>
+
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Open menu</span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" data-nav>
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link is-active" href="menu.html">Menu</a>
+          <a class="nav-link" href="gallery.html">Gallery</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme">
+            <span data-theme-label>Dark</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="page">
+      <section class="page-hero">
+        <div class="container page-hero-grid">
+          <div>
+            <p class="eyebrow">Menu</p>
+            <h1>Simple drinks. Serious flavor.</h1>
+            <p class="muted">Edit names and prices to match your real menu.</p>
+          </div>
+          <div class="frame">
+            <img src="assets/images/menu-board.svg" alt="Illustration of a menu board" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="specials">
+        <div class="container">
+          <div class="section-head">
+            <h2>Seasonal specials</h2>
+            <p class="muted">Limited time drinks, updated weekly.</p>
+          </div>
+
+          <div class="menu-grid">
+            <article class="menu-item">
+              <div class="menu-left">
+                <h3>Caramel Latte</h3>
+                <p class="muted">Espresso, steamed milk, house caramel.</p>
+              </div>
+              <p class="price">$5.50</p>
+            </article>
+            <article class="menu-item">
+              <div class="menu-left">
+                <h3>Mocha</h3>
+                <p class="muted">Espresso, cocoa, milk, whipped cream (optional).</p>
+              </div>
+              <p class="price">$5.75</p>
+            </article>
+            <article class="menu-item">
+              <div class="menu-left">
+                <h3>Cold Brew</h3>
+                <p class="muted">Smooth, chocolatey, served over ice.</p>
+              </div>
+              <p class="price">$4.75</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="container two-col">
+          <div>
+            <h2>Espresso</h2>
+            <div class="menu-grid">
+              <article class="menu-item">
+                <div class="menu-left">
+                  <h3>Espresso</h3>
+                  <p class="muted">Single or double shot.</p>
+                </div>
+                <p class="price">$3.00</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-left">
+                  <h3>Americano</h3>
+                  <p class="muted">Espresso + hot water.</p>
+                </div>
+                <p class="price">$3.50</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-left">
+                  <h3>Cappuccino</h3>
+                  <p class="muted">Equal parts espresso, milk, foam.</p>
+                </div>
+                <p class="price">$4.75</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-left">
+                  <h3>Latte</h3>
+                  <p class="muted">Espresso + silky steamed milk.</p>
+                </div>
+                <p class="price">$5.00</p>
+              </article>
+            </div>
+          </div>
+
+          <div>
+            <h2>Filter & tea</h2>
+            <div class="menu-grid">
+              <article class="menu-item">
+                <div class="menu-left">
+                  <h3>Pour Over</h3>
+                  <p class="muted">Single-origin rotation.</p>
+                </div>
+                <p class="price">$4.50</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-left">
+                  <h3>Batch Brew</h3>
+                  <p class="muted">Fast, fresh, balanced.</p>
+                </div>
+                <p class="price">$3.75</p>
+              </article>
+              <article class="menu-item">
+                <div class="menu-left">
+                  <h3>Tea</h3>
+                  <p class="muted">Black, green, herbal.</p>
+                </div>
+                <p class="price">$3.25</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <p class="footer-brand">Coffe</p>
+          <p class="muted">HTML • CSS • JS website template.</p>
+        </div>
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="menu.html">Menu</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <p class="muted">© <span data-year></span> Coffe. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
+
